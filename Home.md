@@ -1,4 +1,4 @@
-## [ViewTurbo 翻墙神器：轻松加速 YouTube，流畅观看 4K 视频！](https://viewturbo.github.io/web/)
+## [ViewTurbo 翻墙神器：轻松加速 YouTube，流畅观看 4K 视频！](https://viewturbo.net)
 
 在国内想流畅访问 YouTube，找到一款稳定又快速的 VPN 可不是件容易的事。不过，自从用了 **ViewTurbo**，我彻底告别了卡顿和缓冲，4K 视频随便看，连直播都丝滑得不行！  
 
